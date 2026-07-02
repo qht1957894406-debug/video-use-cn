@@ -2,6 +2,25 @@
   <img src="static/video-use-banner.png" alt="video-use" width="100%">
 </p>
 
+# video-use-cn - Chinese Localization Edition
+
+> ⚠️ **This is a modified fork of the official [browser-use/video-use](https://github.com/browser-use/video-use)**
+
+## ✨ What's Different in This Fork
+
+| Feature | Official Version | This Fork |
+|---------|-----------------|-----------|
+| Speech Transcription | Requires ElevenLabs API Key (paid) | ✅ Local OpenAI Whisper, **100% Free** |
+| Chinese Support | Requires paid API | ✅ Native support for **99+ languages** including Chinese |
+| Network Dependency | Requires external API access | ✅ Fully offline capable |
+| Cost | Token-based pricing | ✅ $0 cost |
+| Local Test Script | None | ✅ Included `test_demo.py` |
+| Chinese Documentation | None | ✅ Included `README_CN.md` |
+
+All original video editing features are **100% preserved**. This fork only adds local transcription capabilities to make it more accessible for Chinese users and offline environments.
+
+---
+
 # video-use
 
 Introducing **video-use** — edit videos with Claude Code. 100% open source.
